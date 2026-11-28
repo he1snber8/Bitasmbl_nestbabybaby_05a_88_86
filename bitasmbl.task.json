@@ -1,0 +1,33 @@
+{
+  "branch": "bitasmbl/evaluations/fe6eb4f1-46f1-4bbf-968a-ec12ff8af855-28/11/2026-project-evaluation-Bitasmbl_i-wanna-move_771_88_85",
+  "files": [
+    {
+      "file": "backend/src/modules/ballgame.ts",
+      "fileActivity": {
+        "editEvents": 16,
+        "activeDurationSec": 382,
+        "idleBreaks": 9,
+        "editIntervals": {
+          "averageSec": 3793.25,
+          "medianSec": 365,
+          "rapidEdits": 3,
+          "pauses": 9,
+          "longPauses": 6
+        },
+        "diffStats": {
+          "linesAdded": 13,
+          "linesDeleted": 11
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "05bfca3904653ab11c304672f837f87cb5878cd1",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}
