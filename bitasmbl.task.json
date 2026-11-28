@@ -1,0 +1,35 @@
+{
+  "branch": "bitasmbl/evaluations/89a35926-a035-4143-b8aa-9a0c98e41cca-29/11/2026-project-evaluation-Bitasmbl_i-wanna-move_771_88_85",
+  "projectApplicationId": 88,
+  "projectApplicationLinkedRepoId": 85,
+  "files": [
+    {
+      "file": "backend/src/modules/ballgame.ts",
+      "fileActivity": {
+        "editEvents": 21,
+        "activeDurationSec": 541,
+        "idleBreaks": 12,
+        "editIntervals": {
+          "averageSec": 4203.47619047619,
+          "medianSec": 385.5,
+          "rapidEdits": 3,
+          "pauses": 12,
+          "longPauses": 8
+        },
+        "diffStats": {
+          "linesAdded": 13,
+          "linesDeleted": 12
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}
