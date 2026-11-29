@@ -1,0 +1,38 @@
+{
+  "branch": "bitasmbl/evaluations/e522205f-430b-4571-b50c-86e9194a46e7-29/11/2026-project-evaluation-Bitasmbl_nestbabybaby_05a_88_86",
+  "projectApplicationId": 88,
+  "projectApplicationLinkedRepoId": 86,
+  "requirementId": [
+    941
+  ],
+  "files": [
+    {
+      "file": "backend/src/modules/ballgame.ts",
+      "fileActivity": {
+        "editEvents": 31,
+        "activeDurationSec": 1045,
+        "idleBreaks": 16,
+        "editIntervals": {
+          "averageSec": 4430.419354838709,
+          "medianSec": 361,
+          "rapidEdits": 4,
+          "pauses": 16,
+          "longPauses": 12
+        },
+        "diffStats": {
+          "linesAdded": 15,
+          "linesDeleted": 13
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "0280b404806ae1369629d587172b382823fe47a0",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}
