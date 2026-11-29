@@ -1,0 +1,36 @@
+{
+  "branch": "bitasmbl/evaluations/995823ef-607c-49c7-8b50-4f1c8dd9864f-29/11/2026-941-5/3",
+  "projectApplicationId": 88,
+  "projectApplicationLinkedRepoId": 86,
+  "files": [
+    {
+      "file": "backend/src/modules/ballgame.ts",
+      "requirementId": 941,
+      "fileActivity": {
+        "editEvents": 6,
+        "activeDurationSec": 20,
+        "idleBreaks": 2,
+        "editIntervals": {
+          "averageSec": 2883.3333333333335,
+          "medianSec": 8,
+          "rapidEdits": 3,
+          "pauses": 2,
+          "longPauses": 2
+        },
+        "diffStats": {
+          "linesAdded": 5,
+          "linesDeleted": 4
+        },
+        "sourceHints": {
+          "possiblePaste": false,
+          "suspiciousJump": false
+        }
+      },
+      "fileData": {
+        "blobSha": "3abf01c175582cfdf7b603d88868fc60293fdd85",
+        "mode": "100644",
+        "type": "blob"
+      }
+    }
+  ]
+}
